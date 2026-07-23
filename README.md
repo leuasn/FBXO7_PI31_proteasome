@@ -2,7 +2,7 @@
 
 ![Language](https://img.shields.io/badge/Language-R-blue)
 [![bioRxiv](https://img.shields.io/badge/bioRxiv-2026.05.28.728263-red)](https://www.biorxiv.org/content/10.64898/2026.05.28.728263v2)
-[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.20276561-green)](https://zenodo.org/records/20276561)
+[![DOI](https://zenodo.org/badge/1309223686.svg)](https://doi.org/10.5281/zenodo.21517409)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 
